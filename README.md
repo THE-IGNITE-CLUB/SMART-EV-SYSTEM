@@ -74,6 +74,5 @@ This part connects BMS and Motor together.
 
 **Author:** Malla Manas
 **Author:** Devarakonda Charan
-**Co-Author:** [Partner\ Name]
 
 **Project:** Smart EV Supervisory System (BMS + Motor PI/PWM)
